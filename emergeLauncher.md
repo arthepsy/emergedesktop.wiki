@@ -26,7 +26,7 @@ The settings on the **General** tab allow you to:
 * Type a title text for this window.
 * Select the font, size and color of the title text.
 
-The *Launch Items* tab is where you add, modify or remove programs, commands and other features in emergeLauncher.
+The **Launch Items** tab is where you add, modify or remove programs, commands and other features in emergeLauncher.
 
 Follow the instructions on that picture to add a program, command, etc.
 
