@@ -10,10 +10,10 @@ Each applet is very simple to reconfigure (color, position, functions, loading, 
 [[images/basics/TaskBar2.png]]
 
 They are, from left to right:
-* The gray window: emergeLauncher, which lets you start programs by clicking on their respective icons.
-* The blue window: emergeTasks, which shows the icons of running programs.
-* The red window: emergeTray, which shows icons of system and program features running in the background.
-* The yellow window: emergeCommand, which shows the time and can be used to type commands in.
+* The gray window: [[emergeLauncher]], which lets you start programs by clicking on their respective icons.
+* The blue window: [[emergeTasks]], which shows the icons of running programs.
+* The red window: [[emergeTray]], which shows icons of system and program features running in the background.
+* The yellow window: [[emergeCommand]], which shows the time and can be used to type commands in.
 
 _Note_: If you did not use an installer for Emerge Desktop, but a posterior development build, the applet windows will have a common look and no colors. The instructions in this tutorial apply also to these later builds.
 
@@ -128,3 +128,11 @@ Below Settings, the Help menu consists of:
 3. this **Online Tutorial**,
 4. **Emerge Desktop Website**, which opens Emerge Desktop wiki.
 5. **About**, which displays Emerge Desktop‘s version and authors.
+
+### Applets
+
+Configuration of running applets:
+* [[emergeLauncher]]
+* [[emergeTasks]]
+* [[emergeTray]]
+* [[emergeCommand]]
