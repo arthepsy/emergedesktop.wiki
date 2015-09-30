@@ -4,7 +4,7 @@ EmergeTasks shows an icon for each open program, allowing you to bring an open p
 
 To configure emergeTasks, Ctrl-right-click its window and click on **Configure**,
 
-[[images/basics/eLauncherConfigure.png]]
+[[images/basics/eTasksConfigure.png]]
 
 and you get the configuration dialog box below.
 
