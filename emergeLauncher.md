@@ -4,11 +4,11 @@ EmergeLauncher is used to launch programs by clicking on their respective icons.
 
 To configure emergeLauncher, Ctrl-right-click its window and click on **Configure**,
 
-[[images/basics/eLauncherBoxGeneral.png]]
+[[images/basics/eLauncherConfigure.png]]
 
 and you get the dialog box below.
 
-[[images/basics/eLauncherConfigure.png]]
+[[images/basics/eLauncherBoxGeneral.png]]
 
 The settings on the **General** tab allow you to:
 * Snap the window position to the edges of the monitor and of the other windows.
