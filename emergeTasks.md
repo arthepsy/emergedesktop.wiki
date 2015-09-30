@@ -33,7 +33,7 @@ The **Position** tab allows you to:
 
 [[images/basics/eTasksBoxPosition.png]]
 
-For the settings on the Style Editor tab, see [[Style Editor]] page page.
+For the settings on the Style Editor tab, see [[Style Editor]] page.
 
 ***
 
