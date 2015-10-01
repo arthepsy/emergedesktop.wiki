@@ -61,3 +61,5 @@ Configuration of the other running applets:
 * [[emergeLauncher]]
 * [[emergeTasks]]
 * [[emergeCommand]]
+* [[emergeHotkeys]]
+* [[Other Applets]]
