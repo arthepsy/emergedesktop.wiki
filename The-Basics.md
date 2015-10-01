@@ -137,4 +137,4 @@ Configuration of running applets:
 * [[emergeTray]]
 * [[emergeCommand]]
 * [[emergeHotkeys]]
-* [[Other Applets]
+* [[Other Applets]]
