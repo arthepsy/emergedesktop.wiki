@@ -22,13 +22,13 @@ Emerge Desktop is an alternate Windows shell that allows you to do just that!
 
 #### How is Emerge Desktop different from other alternate Windows shells?
 
-From a complete shell replacement to the addition of a single module to enhance your experience / productivity... From a full-blown themed desktop, to a minimalist shell with no more than a mouse click required to do everything you want... Emerge Desktop can revitalise your desktop experience as much … or as little... as you need
+From a complete shell replacement to the addition of a single module to enhance your experience / productivity... From a full-blown themed desktop, to a minimalist shell with no more than a mouse click required to do everything you want... Emerge Desktop can revitalise your desktop experience as much... or as little... as you need
 
 Emerge Desktop is:
 * **Simple** - You don’t have to become a programmer and write complex scripts to achieve what you want; nor become a desktop architect and write pages of configuration with complex coordinate positioning of your elements
-* **Flexible** - You can use as much, or as little, of it as you want in order to achieve your ends … or even replace the standard Windows shell entirely!
+* **Flexible** - You can use as much, or as little, of it as you want in order to achieve your ends... or even replace the standard Windows shell entirely!
 * **Configurable** - You can hide, or show, as many of the elements as you like. The width of the bevel, border and icon size/padding and, also, the colours and gradient type for many of the elements’ background and fonts can be individually configured. Elements can be positioned where you like, moved, shown/hidden and support click through, transparancy/opacity, and drop-shadows
-* **Modular** - You can add … or even create … your own elements
+* **Modular** - You can add... or even create... your own elements
 * **Compatible** - You can use it alongside other theming tools, application launchers or even other desktop managers / shells!
 
-SO GIVE IT A GO! Because Emerge Desktop might be exactly as much... or as little... as you’re looking for.. out of the box!
+SO GIVE IT A GO! Because Emerge Desktop might be exactly as much... or as little... as you’re looking for... out of the box!
